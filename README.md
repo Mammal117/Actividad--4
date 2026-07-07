@@ -1,4 +1,13 @@
-# Portafolio Web - [Tu Nombre]
+# Portafolio Web - Ortiz Bautista Josue Ahuitz
+
+Actividad: Portafolio Web
+
+Alumno: Ortiz Bautista Josue Ahuitz
+
+N.C:2161187
+
+Profesora: Ing. Adelina Martínez Nieto
+
 
 Portafolio personal desarrollado como parte de la Actividad 4: Portafolio Web con Bootstrap o Tailwind. Este proyecto presenta mi información académica, habilidades, proyectos y datos de contacto en un sitio web responsivo y funcional.
 
@@ -49,33 +58,38 @@ Este portafolio fue construido utilizando **Bootstrap** como framework de CSS, s
 
 ## Capturas de pantalla
 
-A continuacion se muestran capturas del portafolio funcionando en el navegador.
-
 ### Seccion de inicio
 
-[PEGAR AQUI LA CAPTURA DE LA SECCION HERO / INICIO]
+<img width="1920" height="1080" alt="Captura de pantalla (1)" src="https://github.com/user-attachments/assets/91c60aea-8a18-4c26-99c2-58ef3d791f2a" />
+
 
 ### Seccion sobre mi
 
-[PEGAR AQUI LA CAPTURA DE LA SECCION SOBRE MI]
+<img width="1871" height="911" alt="image" src="https://github.com/user-attachments/assets/f190a3c3-2102-4e91-8397-9ac790743c45" />
+
 
 ### Seccion de habilidades
 
-[PEGAR AQUI LA CAPTURA DE LA SECCION DE SKILLS]
+<img width="1891" height="912" alt="image" src="https://github.com/user-attachments/assets/36101efa-e660-41df-af52-7efe9c436a45" />
+
 
 ### Seccion de resumen (educacion)
 
-[PEGAR AQUI LA CAPTURA DE LA SECCION DE RESUME / EDUCACION]
+<img width="1905" height="802" alt="image" src="https://github.com/user-attachments/assets/ea68f280-506c-4df5-aa06-ac41286519a0" />
+
 
 ### Seccion de portafolio
 
-[PEGAR AQUI LA CAPTURA DE LA SECCION DE PROYECTOS]
+
+<img width="1900" height="923" alt="image" src="https://github.com/user-attachments/assets/008dcdda-fa24-4a55-9469-039e1f1a425b" />
+<img width="1892" height="910" alt="image" src="https://github.com/user-attachments/assets/df6dc2b2-f20f-455b-a7bd-e732c8b9dac0" />
+
 
 ### Seccion de contacto
 
-[PEGAR AQUI LA CAPTURA DE LA SECCION DE CONTACTO]
+<img width="1903" height="908" alt="image" src="https://github.com/user-attachments/assets/2f527288-ba64-4240-9b81-004ac7b2d25b" />
 
-## Enlaces
 
-- Repositorio en GitHub: [PEGAR AQUI EL LINK DEL REPOSITORIO]
-- Portafolio en GitHub Pages: [PEGAR AQUI EL LINK DE GITHUB PAGES]
+## Link de la plantilla del portafolio que se uso:
+
+https://bootstrapmade.com/mypage-bootstrap-personal-template/
