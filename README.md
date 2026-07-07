@@ -60,7 +60,8 @@ Este portafolio fue construido utilizando **Bootstrap** como framework de CSS, s
 
 ### Seccion de inicio
 
-<img width="1920" height="1080" alt="Captura de pantalla (1)" src="https://github.com/user-attachments/assets/91c60aea-8a18-4c26-99c2-58ef3d791f2a" />
+<img width="1893" height="912" alt="Captura de pantalla 2026-07-07 014800" src="https://github.com/user-attachments/assets/f3b3953c-685c-4af2-93ae-8cde1ffe74d4" />
+
 
 
 ### Seccion sobre mi
